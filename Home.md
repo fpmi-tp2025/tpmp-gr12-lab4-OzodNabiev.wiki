@@ -4,5 +4,5 @@
 
 ## Разделы
 
-[Глоссарий]()
+[Глоссарий](https://github.com/fpmi-tp2025/tpmp-gr12-lab4-OzodNabiev/wiki/Glossary)
 
