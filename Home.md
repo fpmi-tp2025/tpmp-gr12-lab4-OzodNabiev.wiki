@@ -6,7 +6,7 @@
 
 [Глоссарий](https://github.com/fpmi-tp2025/tpmp-gr12-lab4-OzodNabiev/wiki/Glossary)
 
-[Функциональные требования]()
+[Функциональные требования](https://github.com/fpmi-tp2025/tpmp-gr12-lab4-OzodNabiev/wiki/Functional-Requirements)
 
 [Спецификация проекта](https://github.com/fpmi-tp2025/tpmp-gr12-lab4-OzodNabiev/wiki/Database-Schema)
 
