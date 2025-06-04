@@ -12,4 +12,4 @@
 
 [Схема базы данных](https://github.com/fpmi-tp2025/tpmp-gr12-lab4-OzodNabiev/wiki/Database-Schema)
 
-[Презентация]()
+[Презентация](https://github.com/fpmi-tp2025/tpmp-gr12-lab4-OzodNabiev/wiki/Presentation)
