@@ -12,4 +12,3 @@
     Исходный код на C в папке src/.
     UML-диаграммы в папке diagrams/.
 
-Слайды:[CountryApp_Presentation.docx](https://github.com/user-attachments/files/20589745/CountryApp_Presentation.docx)
